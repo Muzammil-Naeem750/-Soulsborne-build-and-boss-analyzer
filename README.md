@@ -9,9 +9,9 @@ This small project does the following:
 
 ## HOW TO RUN IT
 
-'''bash
+```bash
 python souls_analyzer.py
-'''
+```
 
 _ _ _
 Built By Muzammil Naeem
